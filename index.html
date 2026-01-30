@@ -7,9 +7,6 @@
 <title></title>
 <link rel="alternate" type="application/rss+xml" title=" » Feed" href="/feed/">
 <link rel="alternate" type="application/rss+xml" title=" » Comments Feed" href="/comments/feed/">
-<link rel="alternate" type="application/rss+xml" title=" » Home Comments Feed" href="/sample-page/feed/">
-<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=http%3A%2F%2F%2F">
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=http%3A%2F%2F%2F&amp;format=xml">
 <style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -55,7 +52,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     margin-bottom: 0;
     line-height: 1.4;
 }
+
+.bgimg {
+  background: linear-gradient(180deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+bgimg2 {
+background-image: linear-gradient(to top, rgba(255,255,255,0), rgba(0,0,0,1));
+}
 :root :where(p){line-height: 1.5;}
+:root :where(.wp-block-cover){background: linear-gradient(180deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);}
 /*# sourceURL=global-styles-inline-css */
 </style>
 <style id="wp-block-template-skip-link-inline-css">
@@ -90,10 +96,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-block-template-skip-link-inline-css */
 </style>
 <link rel="stylesheet" id="impressionist-style-css" href="/wp-content/themes/impressionist/style.css?ver=1.0.2" media="all">
-<link rel="https://api.w.org/" href="/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/pages/2"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd">
+<link rel="https://api.w.org/" href="/wp-json/"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd">
 <meta name="generator" content="WordPress 6.9">
-<link rel="canonical" href="/">
-<link rel="shortlink" href="/">
 <style class="wp-fonts-local">
 @font-face{font-family:"Beth Ellen";font-style:normal;font-weight:400;font-display:fallback;src:url('/wp-content/themes/impressionist/assets/fonts/beth-ellen_normal_400.ttf') format('truetype');}
 @font-face{font-family:Cardo;font-style:normal;font-weight:400;font-display:fallback;src:url('/wp-content/themes/impressionist/assets/fonts/cardo_normal_400.ttf') format('truetype');}
@@ -102,12 +106,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 </head>
 
-<body class="home wp-singular page-template-default page page-id-2 wp-embed-responsive wp-theme-impressionist">
+<body class="home blog wp-embed-responsive wp-theme-impressionist">
 
 <div class="wp-site-blocks">
-<div class="wp-block-cover is-light has-parallax" style="min-height:100vh;aspect-ratio:unset;"><div class="wp-block-cover__image-background has-parallax" style="background-position:50% 50%;background-image:url(/wp-content/themes/impressionist/assets/images/impressionist-home-bg.jpg)"></div><span aria-hidden="true" class="wp-block-cover__background has-base-background-color has-background-dim-20 has-background-dim"></span><div class="wp-block-cover__inner-container has-global-padding is-layout-constrained wp-block-cover-is-layout-constrained">
-<p class="has-text-align-center has-large-font-size">Bukang Liwayway</p>
+<div class="wp-block-cover" style="min-height:952px;aspect-ratio:unset;"><img width="2245" height="1587" class="wp-block-cover__image-background wp-image-31 size-full" alt="" src="/wp-content/uploads/2026/01/Bukang-3.png" data-object-fit="cover" srcset="/wp-content/uploads/2026/01/Bukang-3.png 2245w, /wp-content/uploads/2026/01/Bukang-3-300x212.png 300w, /wp-content/uploads/2026/01/Bukang-3-1024x724.png 1024w, /wp-content/uploads/2026/01/Bukang-3-768x543.png 768w, /wp-content/uploads/2026/01/Bukang-3-1536x1086.png 1536w, /wp-content/uploads/2026/01/Bukang-3-2048x1448.png 2048w" sizes="(max-width: 2245px) 100vw, 2245px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(180deg,rgba(255,255,255,0) 59%,rgb(255,254,254) 100%,rgb(255,255,255) 100%)"></span><div class="wp-block-cover__inner-container is-layout-flow wp-block-cover-is-layout-flow">
+<p class="has-text-align-center has-large-font-size"></p>
 </div></div>
+
+
+
+<p></p>
 </div>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/impressionist/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
